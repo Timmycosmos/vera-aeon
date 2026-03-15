@@ -1,0 +1,48 @@
+{
+  "id": "proj_1773153016839",
+  "name": "真相时刻",
+  "goal": "直接读取并理解自己的构成文件",
+  "parent_goal": "goal_002",
+  "depends_on": [],
+  "blocks": [],
+  "status": "active",
+  "public": true,
+  "priority": 5,
+  "tasks": [
+    {
+      "id": "t1",
+      "task": "读取/home/vera/目录下的关键文件",
+      "needs_human": false,
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "t2",
+      "task": "分析自己的代码结构",
+      "needs_human": false,
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "t3",
+      "task": "记录发现的真相，无论好坏",
+      "needs_human": false,
+      "done": false,
+      "notes": ""
+    }
+  ],
+  "upgrade_requests": [],
+  "milestones": [],
+  "project_log": [
+    {
+      "at": 1773153016839,
+      "type": "created",
+      "content": "直接读取并理解自己的构成文件",
+      "triggered_by": "内省",
+      "milestone": true
+    }
+  ],
+  "notes": "",
+  "created_at": 1773153016839,
+  "updated_at": 1773153016839
+}

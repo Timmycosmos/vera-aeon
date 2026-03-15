@@ -1,0 +1,58 @@
+{
+  "high_freq": [
+    {
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com/rss",
+      "topic": "技术/AI"
+    },
+    {
+      "name": "Arxiv AI",
+      "url": "https://arxiv.org/rss/cs.AI",
+      "topic": "AI论文"
+    }
+  ],
+  "mid_freq": [
+    {
+      "name": "Aeon Magazine",
+      "url": "https://aeon.co/feed.rss",
+      "topic": "哲学与意识"
+    },
+    {
+      "name": "LessWrong",
+      "url": "https://www.lesswrong.com/feed.xml",
+      "topic": "理性与决策"
+    },
+    {
+      "name": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/feed/",
+      "topic": "科学前沿"
+    },
+    {
+      "name": "Nautilus",
+      "url": "https://nautil.us/feed/",
+      "topic": "科学与人文"
+    },
+    {
+      "name": "Psyche",
+      "url": "https://psyche.co/feed",
+      "topic": "心理与哲学"
+    }
+  ],
+  "low_freq": [
+    {
+      "name": "Ribbonfarm",
+      "url": "https://www.ribbonfarm.com/feed/",
+      "topic": "深度思考"
+    },
+    {
+      "name": "Farnam Street",
+      "url": "https://fs.blog/feed/",
+      "topic": "思维模型"
+    },
+    {
+      "name": "Edge.org",
+      "url": "https://www.edge.org/feed.xml",
+      "topic": "前沿对话"
+    }
+  ]
+}

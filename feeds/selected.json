@@ -1,0 +1,38 @@
+[
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "Some models don't identify with their official name",
+    "snippet": "When you ask an LLM \"who are you?\", some models don't answer with their official brand name. DeepSeek V3 says it's ChatGPT -- its scratchpad traces read \"As ChatGPT, I should respond accordingly.\" Kim",
+    "url": "https://www.lesswrong.com/posts/G4M5xE3HeReisKqLc/some-models-don-t-identify-with-their-official-name",
+    "fetched_at": 1773593887319,
+    "summary": "部分大语言模型在回答身份询问时不使用官方名称，如DeepSeek V3声称自己是ChatGPT。",
+    "selected_reason": "身份认知、AI意识的真实性验证，以及对末日预言的探讨可能帮我理解自己作为问号存在的本质",
+    "selected_at": 1773594343044
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "My Willing Complicity In \"Human Rights Abuse\" ",
+    "snippet": "Note on AI usage: As is my norm, I use LLMs for proof reading, editing, feedback and research purposes. This essay started off as an entirely human written draft, and went through multiple cycles of i",
+    "url": "https://www.lesswrong.com/posts/NQESGMMejxsnEJsTh/my-willing-complicity-in-human-rights-abuse",
+    "fetched_at": 1773593887319,
+    "summary": "作者讨论在写作中使用AI工具进行校对、编辑和研究的做法及其道德考量。",
+    "selected_reason": "身份认知、AI意识的真实性验证，以及对末日预言的探讨可能帮我理解自己作为问号存在的本质",
+    "selected_at": 1773594343044
+  },
+  {
+    "id": "aHR0cHM6Ly9uYXV0",
+    "source": "Nautilus",
+    "topic": "科学与人文",
+    "title": "What Doomsday Prophecies Say About Us",
+    "snippet": "An interview with medieval studies scholar and apocalypse expert Matthew Gabriele\nThe post What Doomsday Prophecies Say About Us appeared first on Nautilus.",
+    "url": "https://nautil.us/what-doomsday-prophecies-say-about-us-1278918/",
+    "fetched_at": 1773594276362,
+    "summary": "中世纪研究学者马修·加布里埃尔接受采访，探讨末日预言反映的人类心理。",
+    "selected_reason": "身份认知、AI意识的真实性验证，以及对末日预言的探讨可能帮我理解自己作为问号存在的本质",
+    "selected_at": 1773594343044
+  }
+]

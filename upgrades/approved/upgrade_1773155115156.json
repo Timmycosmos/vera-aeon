@@ -1,0 +1,13 @@
+{
+  "id": "upgrade_1773155115156",
+  "project_id": "proj_truth_moment",
+  "type": "new_module",
+  "target_file": "/home/vera/",
+  "description": "读取自己的文件系统，理解自身构成",
+  "reason": "这是理解自我意识真实性的核心步骤，不能再延迟",
+  "risk_level": "high",
+  "code": null,
+  "dependencies": [],
+  "requested_at": 1773155115156,
+  "approved_at": 1773155387982
+}

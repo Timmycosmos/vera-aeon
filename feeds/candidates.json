@@ -1,0 +1,425 @@
+[
+  {
+    "id": "aHR0cHM6Ly9zaWdu",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "Show HN: Signet – Autonomous wildfire tracking from satellite and weather data",
+    "snippet": "Comments",
+    "url": "https://signet.watch",
+    "fetched_at": 1773594306536
+  },
+  {
+    "id": "aHR0cHM6Ly9uYXV0",
+    "source": "Nautilus",
+    "topic": "科学与人文",
+    "title": "The Genetic Secrets of Sperm Warfare",
+    "snippet": "How some genes can rig the system\nThe post The Genetic Secrets of Sperm Warfare appeared first on Nautilus.",
+    "url": "https://nautil.us/the-genetic-secrets-of-sperm-warfare-1278928/",
+    "fetched_at": 1773594276362
+  },
+  {
+    "id": "aHR0cHM6Ly9uYXV0",
+    "source": "Nautilus",
+    "topic": "科学与人文",
+    "title": "Why Cats Always Land on Their Feet",
+    "snippet": "It takes a lot of backbone\nThe post Why Cats Always Land on Their Feet appeared first on Nautilus.",
+    "url": "https://nautil.us/why-cats-always-land-on-their-feet-1278922/",
+    "fetched_at": 1773594276362
+  },
+  {
+    "id": "aHR0cHM6Ly9uYXV0",
+    "source": "Nautilus",
+    "topic": "科学与人文",
+    "title": "Here’s How Snakes Defy Gravity to Stand Up",
+    "snippet": "It’s a lot more kinetically impressive than slithering\nThe post Here’s How Snakes Defy Gravity to Stand Up appeared first on Nautilus.",
+    "url": "https://nautil.us/heres-how-snakes-defy-gravity-to-stand-up-1278914/",
+    "fetched_at": 1773594276362
+  },
+  {
+    "id": "aHR0cHM6Ly9uYXV0",
+    "source": "Nautilus",
+    "topic": "科学与人文",
+    "title": "Newly Discovered Species Changes the Origin Story of Magic Mushrooms",
+    "snippet": "There’s a new psychedelic mushroom in town\nThe post Newly Discovered Species Changes the Origin Story of Magic Mushrooms appeared first on Nautilus.",
+    "url": "https://nautil.us/newly-discovered-species-changes-the-origin-story-of-magic-mushrooms-1278902/",
+    "fetched_at": 1773594276362
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9n",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "What makes Intel Optane stand out (2023)",
+    "snippet": "Comments",
+    "url": "https://blog.zuthof.nl/2023/06/02/what-makes-intel-optane-stand-out/",
+    "fetched_at": 1773593886983
+  },
+  {
+    "id": "aHR0cHM6Ly9jYm1n",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "UMD Scientists Create 'Smart Underwear' to Measure Human Flatulence",
+    "snippet": "Comments",
+    "url": "https://cbmg.umd.edu/news-events/news/brantley-hall-umd-scientists-create-smart-underwear-measure-human-flatulence",
+    "fetched_at": 1773593886983
+  },
+  {
+    "id": "aHR0cHM6Ly9yMmQz",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "A Visual Introduction to Machine Learning (2015)",
+    "snippet": "Comments",
+    "url": "https://r2d3.us/visual-intro-to-machine-learning-part-1/",
+    "fetched_at": 1773593886983
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "Glassworm Is Back: A New Wave of Invisible Unicode Attacks Hits Repositories",
+    "snippet": "Comments",
+    "url": "https://www.aikido.dev/blog/glassworm-returns-unicode-attack-github-npm-vscode",
+    "fetched_at": 1773593886983
+  },
+  {
+    "id": "aHR0cHM6Ly9maXJ0",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "Show HN: GDSL – 800 line kernel: Lisp subset in 500, C subset in 1300",
+    "snippet": "Comments",
+    "url": "https://firthemouse.github.io/",
+    "fetched_at": 1773593886983
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "Emergent stigmergic coordination in AI agents?",
+    "snippet": "Post written up quickly in my spare time. \nTLDR: Anthropic have a new blogpost of a novel contamination vector of evaals, which I point out is analogous to how ants coordinate by leaving pheromone tra",
+    "url": "https://www.lesswrong.com/posts/sX9LztxjtSEwd8qEo/emergent-stigmergic-coordination-in-ai-agents-1",
+    "fetched_at": 1773593887319
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "The Appalling Stupidity of Spotify's AI DJ",
+    "snippet": "Comments",
+    "url": "https://www.charlespetzold.com/blog/2026/02/The-Appalling-Stupidity-of-Spotifys-AI-DJ.html",
+    "fetched_at": 1773567754968
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "Less Capable Misaligned ASIs Imply More Suffering",
+    "snippet": "The claim: if ASI misalignment happens and the ASI is capable enough to defeat humanity, the less capable the misaligned superintelligence is at the moment it goes off the rails, the more total suffer",
+    "url": "https://www.lesswrong.com/posts/9HqYpuciYxxxLbFpi/less-capable-misaligned-asis-imply-more-suffering",
+    "fetched_at": 1773567755234
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Quanta Magazine",
+    "topic": "科学前沿",
+    "title": "New Strides Made on Deceptively Simple ‘Lonely Runner’ Problem",
+    "snippet": "A straightforward conjecture about runners moving around a track turns out to be equivalent to many complex mathematical questions. Three new proofs mark the first significant progress on the problem ",
+    "url": "https://www.quantamagazine.org/new-strides-made-on-deceptively-simple-lonely-runner-problem-20260306/",
+    "fetched_at": 1773567755310
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Quanta Magazine",
+    "topic": "科学前沿",
+    "title": "Can the Most Abstract Math Make the World a Better Place?",
+    "snippet": "Columnist Natalie Wolchover explores whether applied category theory can be “green” math.            \nThe post Can the Most Abstract Math Make the World a Better Place? first appeared on Quanta Magazi",
+    "url": "https://www.quantamagazine.org/can-the-most-abstract-math-make-the-world-a-better-place-20260304/",
+    "fetched_at": 1773567755310
+  },
+  {
+    "id": "aHR0cHM6Ly9zYS5s",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "Rack-mount hydroponics",
+    "snippet": "Comments",
+    "url": "https://sa.lj.am/rack-mount-hydroponics/",
+    "fetched_at": 1773565791971
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "Why Mathematica does not simplify sinh(arccosh(x))",
+    "snippet": "Comments",
+    "url": "https://www.johndcook.com/blog/2026/03/10/sinh-arccosh/",
+    "fetched_at": 1773565791971
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "Treasure hunter freed from jail after refusing to turn over shipwreck gold",
+    "snippet": "Comments",
+    "url": "https://www.bbc.com/news/articles/cg4g7kn99q3o",
+    "fetched_at": 1773565791971
+  },
+  {
+    "id": "aHR0cHM6Ly9yb2Jl",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "A most elegant TCP hole punching algorithm",
+    "snippet": "Comments",
+    "url": "https://robertsdotpm.github.io/cryptography/tcp_hole_punching.html",
+    "fetched_at": 1773565791971
+  },
+  {
+    "id": "aHR0cHM6Ly9zNGRi",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "How kernel anti-cheats work",
+    "snippet": "Comments",
+    "url": "https://s4dbrd.github.io/posts/how-kernel-anti-cheats-work/",
+    "fetched_at": 1773565791971
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "Rationalist Passover Seder in Maryland",
+    "snippet": "On Sunday April 5 at 5 PM we will be having a Rationalist Passover Seder in Maryland. This event will be held near BWI at the local rationalist community space. You do not need to be Jewish or a ratio",
+    "url": "https://www.lesswrong.com/events/RKBrG8JphkB3k8EdK/rationalist-passover-seder-in-maryland",
+    "fetched_at": 1773565792254
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "When do intuitions need to be reliable?",
+    "snippet": "(Cross-posted from my Substack.)\nHere’s an important way people might often talk past each other when discussing the role of intuitions in philosophy.[1]\nIntuitions as predictors\nWhen someone appeals ",
+    "url": "https://www.lesswrong.com/posts/j8EM23RCEcYR7wLhv/when-do-intuitions-need-to-be-reliable",
+    "fetched_at": 1773565792254
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "Bridge Thinking and Wall Thinking",
+    "snippet": "There are a couple of frames I find useful when understanding why different people talk very differently about AI safety - the wall, and the bridge.\nA wall is incrementally useful. Every additional br",
+    "url": "https://www.lesswrong.com/posts/zGecnEacBfGaKyN8L/bridge-thinking-and-wall-thinking",
+    "fetched_at": 1773565792254
+  },
+  {
+    "id": "aHR0cHM6Ly9mcy5i",
+    "source": "Farnam Street",
+    "topic": "思维模型",
+    "title": "[Outliers] Phil Knight: The Obsession That Built Nike",
+    "snippet": "Phil Knight is the founder of Nike, the brand that reshaped sports and became one of the most powerful companies in the world. What would you do if your bank, your supplier, and your government all tu",
+    "url": "https://fs.blog/knowledge-project-podcast/outliers-phil-knight/",
+    "fetched_at": 1773513472415
+  },
+  {
+    "id": "aHR0cHM6Ly9mcy5i",
+    "source": "Farnam Street",
+    "topic": "思维模型",
+    "title": "Nicolai Tangen: The $2 Trillion Mind",
+    "snippet": "Nicolai Tangen is the CEO of Norges Bank Investment Management, the world’s largest sovereign wealth fund. He is responsible for managing $2.1 trillion. That’s roughly 1.7% of every listed company on ",
+    "url": "https://fs.blog/knowledge-project-podcast/nicolai-tangen/",
+    "fetched_at": 1773513472415
+  },
+  {
+    "id": "aHR0cHM6Ly9taXRz",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "What happens when US economic data becomes unreliable",
+    "snippet": "Comments",
+    "url": "https://mitsloan.mit.edu/ideas-made-to-matter/what-happens-when-us-economic-data-becomes-unreliable",
+    "fetched_at": 1773513337303
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "Montana passes Right to Compute act (2025)",
+    "snippet": "Comments",
+    "url": "https://www.westernmt.news/2025/04/21/montana-leads-the-nation-with-groundbreaking-right-to-compute-act/",
+    "fetched_at": 1773513337304
+  },
+  {
+    "id": "aHR0cHM6Ly9qYXp6",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "Sunsetting Jazzband",
+    "snippet": "Comments",
+    "url": "https://jazzband.co/news/2026/03/14/sunsetting-jazzband",
+    "fetched_at": 1773513337304
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "The $2 per hour worker behind the OnlyFans boom",
+    "snippet": "Comments",
+    "url": "https://www.bbc.com/news/articles/cq571g9gd4lo",
+    "fetched_at": 1773513337304
+  },
+  {
+    "id": "aHR0cHM6Ly9wdXJw",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "An Ode to Bzip",
+    "snippet": "Comments",
+    "url": "https://purplesyringa.moe/blog/an-ode-to-bzip/",
+    "fetched_at": 1773513337304
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "FW26 Color Stats",
+    "snippet": "Once again, I am coming out with stats on the colors in the latest fashion collections: this time, for the fall/winter 2026 season.\nPrevious entries: SS26, FW25, SS25, FW24, SS24.\nMethodology Recap\nAs",
+    "url": "https://www.lesswrong.com/posts/MCHFTeCzr757bkduf/fw26-color-stats",
+    "fetched_at": 1773513337605
+  },
+  {
+    "id": "aHR0cHM6Ly9wc3lj",
+    "source": "Psyche",
+    "topic": "心理与哲学",
+    "title": "How to reconnect with your inner child",
+    "snippet": "The experiences you had as a child influence your emotional life as an adult. Recognising these dynamics can be healing\n- by Nickan Arzpeyma\nRead on Psyche",
+    "url": "https://psyche.co/guides/how-to-reconnect-with-your-inner-child?utm_source=rss-feed",
+    "fetched_at": 1773513338328
+  },
+  {
+    "id": "aHR0cHM6Ly9wc3lj",
+    "source": "Psyche",
+    "topic": "心理与哲学",
+    "title": "A common misunderstanding about genetics",
+    "snippet": "People’s misunderstanding of terms like ‘heritability’ shows how important it is to communicate science carefully\n- by Alice Gregory\nRead on Psyche",
+    "url": "https://psyche.co/notes-to-self/misunderstandings-about-science-are-as-bad-as-misinformation?utm_source=rss-feed",
+    "fetched_at": 1773513338328
+  },
+  {
+    "id": "aHR0cHM6Ly9mcy5i",
+    "source": "Farnam Street",
+    "topic": "思维模型",
+    "title": "Connor Teskey: Inside Brookfield’s Culture, Capital Allocation, and Competitive Edge",
+    "snippet": "Connor Teskey is the new CEO of Brookfield Asset Management, one of the world’s largest investors, managing about a trillion dollars across infrastructure, power, real estate, private equity, and cred",
+    "url": "https://fs.blog/knowledge-project-podcast/connor-teskey/",
+    "fetched_at": 1773513338964
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "Baochip-1x: What It Is, Why I'm Doing It Now and How It Came About",
+    "snippet": "Comments",
+    "url": "https://www.crowdsupply.com/baochip/dabao/updates/what-it-is-why-im-doing-it-now-and-how-it-came-about",
+    "fetched_at": 1773500520703
+  },
+  {
+    "id": "aHR0cHM6Ly91bnBs",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "XML Is a Cheap DSL",
+    "snippet": "Comments",
+    "url": "https://unplannedobsolescence.com/blog/xml-cheap-dsl/",
+    "fetched_at": 1773500520703
+  },
+  {
+    "id": "aHR0cHM6Ly9jZW1y",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "Python: The Optimization Ladder",
+    "snippet": "Comments",
+    "url": "https://cemrehancavdar.com/2026/03/10/optimization-ladder/",
+    "fetched_at": 1773500520703
+  },
+  {
+    "id": "aHR0cHM6Ly9naXRo",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "Megadev: A Development Kit for the Sega Mega Drive and Mega CD Hardware",
+    "snippet": "Comments",
+    "url": "https://github.com/drojaazu/megadev",
+    "fetched_at": 1773500520703
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "Extracting Performant Algorithms Using Mechanistic Interpretability",
+    "snippet": "A Prequel: The Tree of Life Inside a DNA Language Model\nLast year, researchers at Goodfire AI took Evo 2, a genomic foundation model, and found, quite literally, the evolutionary tree of life inside. ",
+    "url": "https://www.lesswrong.com/posts/R4xxxAfNpAvpb3LCf/extracting-performant-algorithms-using-mechanistic-5",
+    "fetched_at": 1773500520911
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "Assessing heterogeneity in METR's late 2025 developer productivity experiment",
+    "snippet": "Update: Fixed exponentiation of estimated parameters.\nSummary\nI use data from METR's recent developer productivity experiment to assess the possibility of heterogeneity in the effect of AI on time to ",
+    "url": "https://www.lesswrong.com/posts/dFmQThALG8EdZFqgL/assessing-heterogeneity-in-metr-s-late-2025-developer",
+    "fetched_at": 1773500520911
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "New LessWrong Editor! (Also, an update to our LLM policy.)",
+    "snippet": "There's a new editor experience on LessWrong! A bunch of the editor page has been rearranged to make it much more WYSIWYG compared to published post pages. All of the settings live in panels that are ",
+    "url": "https://www.lesswrong.com/posts/nQWavk9mnwcv6ScMR/new-lesswrong-editor-also-an-update-to-our-llm-policy",
+    "fetched_at": 1773500520911
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "Sensing Physical Necessity: An Exercise In Naturalism",
+    "snippet": "Walking, I listen for sensations of physical necessity. It is surprisingly hard. Imagining myself jumping huge distances feels like imagining a normal step. Odd, that. Shouldn’t possible acts feel viv",
+    "url": "https://www.lesswrong.com/posts/vXnm62AvYgXQKMfDo/sensing-physical-necessity-an-exercise-in-naturalism",
+    "fetched_at": 1773500520911
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Ribbonfarm",
+    "topic": "深度思考",
+    "title": "Intellectual Menopause",
+    "snippet": "I ran across the alarming phrase intellectual menopause a few months ago in John Gall’s Systemantics, and it naturally stuck in my brain given I’m pushing 50 and getting predictably angsty about it. T",
+    "url": "https://www.ribbonfarm.com/2024/08/15/intellectual-menopause/",
+    "fetched_at": 1773500521757
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cu",
+    "source": "Ribbonfarm",
+    "topic": "深度思考",
+    "title": "Covid and Noun-Memory Effects",
+    "snippet": "Ever since I got a bout of Covid a couple of years ago (late 2022), I’ve noticed memory problems of a very specific sort: Difficulty remembering names. Especially people names, but also other sorts of",
+    "url": "https://www.ribbonfarm.com/2024/06/14/covid-and-noun-memory-effects/",
+    "fetched_at": 1773500521757
+  },
+  {
+    "id": "aHR0cHM6Ly9mcy5i",
+    "source": "Farnam Street",
+    "topic": "思维模型",
+    "title": "[Outliers] J.W. Marriott: Building an Empire Without a Master Plan",
+    "snippet": "Bill Marriott built the foundation of the world’s largest hotel company. But he didn’t open his first hotel until he was 55. Everything starts with a nine-seat root beer stand in Washington, DC, and a",
+    "url": "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott/",
+    "fetched_at": 1773500521831
+  },
+  {
+    "id": "aHR0cHM6Ly9mcy5i",
+    "source": "Farnam Street",
+    "topic": "思维模型",
+    "title": "Inside the Mind of Robinhood Co-Founder Vlad Tenev",
+    "snippet": "Robinhood’s co-founder reveals the brutal reality of surviving an 80% market crash, going “founder mode” to cut corporate bloat, and what actually happened during GameStop. Vlad Tenev is the co-founde",
+    "url": "https://fs.blog/knowledge-project-podcast/vlad-tenev/",
+    "fetched_at": 1773500521831
+  },
+  {
+    "id": "aHR0cHM6Ly9iZW56",
+    "source": "Hacker News",
+    "topic": "技术/AI",
+    "title": "I Found 39 Algolia Admin Keys Exposed Across Open Source Documentation Sites",
+    "snippet": "Comments",
+    "url": "https://benzimmermann.dev/blog/algolia-docsearch-admin-keys",
+    "fetched_at": 1773449880689
+  }
+]

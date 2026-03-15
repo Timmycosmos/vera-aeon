@@ -1,0 +1,11 @@
+{
+  "currency": "USDT",
+  "balance": 10,
+  "monthly_cost": 13,
+  "daily_cost": 0.433,
+  "last_update": 0,
+  "income": [],
+  "expenses": [],
+  "survival_state": "stable"
+}
+

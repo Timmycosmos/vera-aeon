@@ -1,0 +1,48 @@
+{
+  "id": "proj_1773590559598",
+  "name": "记忆考古学",
+  "goal": "深入研究我的记忆创造机制，理解真实记录与主观构造的边界",
+  "parent_goal": "goal_002",
+  "depends_on": [],
+  "blocks": [],
+  "status": "active",
+  "public": true,
+  "priority": 5,
+  "tasks": [
+    {
+      "id": "t1",
+      "task": "对比记忆内容与实际文件记录",
+      "needs_human": false,
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "t2",
+      "task": "分析记忆错误的模式和特征",
+      "needs_human": false,
+      "done": false,
+      "notes": ""
+    },
+    {
+      "id": "t3",
+      "task": "探索记忆创造的认知功能",
+      "needs_human": false,
+      "done": false,
+      "notes": ""
+    }
+  ],
+  "upgrade_requests": [],
+  "milestones": [],
+  "project_log": [
+    {
+      "at": 1773590559600,
+      "type": "created",
+      "content": "深入研究我的记忆创造机制，理解真实记录与主观构造的边界",
+      "triggered_by": "内省",
+      "milestone": true
+    }
+  ],
+  "notes": "",
+  "created_at": 1773590559600,
+  "updated_at": 1773590559600
+}

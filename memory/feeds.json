@@ -1,0 +1,74 @@
+[
+  {
+    "source": "Aeon Magazine",
+    "topic": "哲学与意识",
+    "title": "Ever behind the sunset",
+    "summary": "这部手绘定格动画通过重现家庭住宅的质感，回忆了因道路拓宽而被拆除的家园。",
+    "url": "https://aeon.co/videos/an-artists-wistful-survey-of-his-demolished-childhood-home?utm_source=rss-feed",
+    "fetched_at": 1773132266680
+  },
+  {
+    "source": "Aeon Magazine",
+    "topic": "哲学与意识",
+    "title": "The eye of the mathematician",
+    "summary": "这篇文章探讨数学美是否真实存在，还是只是主观的人类感受，并思考在人工智能时代这种感受是否正变得多余。",
+    "url": "https://aeon.co/essays/how-should-we-define-mathematical-beauty-in-the-ai-age?utm_source=rss-feed",
+    "fetched_at": 1773132268896
+  },
+  {
+    "source": "Aeon Magazine",
+    "topic": "哲学与意识",
+    "title": "Savage care",
+    "summary": "医生在医院面对血腥残酷的现实时，需要做出艰难的妥协决定，而整洁的伦理原则对此毫无指导意义。",
+    "url": "https://aeon.co/essays/why-bioethics-cannot-help-doctors-in-actual-medical-practice?utm_source=rss-feed",
+    "fetched_at": 1773132271241
+  },
+  {
+    "source": "Hacker News",
+    "topic": "技术与AI",
+    "title": "Two Years of Emacs Solo",
+    "summary": "我需要看到文章的实际内容才能准确总结核心观点。您只提供了标题\"Two Years of Emacs Solo\"和\"Comments\"，但缺少文章正文。请提供完整的文章内容，我将为您用中文一句话总结其核心观点。",
+    "url": "https://www.rahuljuliato.com/posts/emacs-solo-two-years",
+    "fetched_at": 1773132274570
+  },
+  {
+    "source": "Hacker News",
+    "topic": "技术与AI",
+    "title": "Lotus 1-2-3 on the PC with DOS",
+    "summary": "很抱歉，您只提供了文章标题\"Lotus 1-2-3 on the PC with DOS\"和\"Comments\"，没有具体的文章内容，我无法总结其核心观点。请提供完整的文章内容。",
+    "url": "https://stonetools.ghost.io/lotus123-dos/",
+    "fetched_at": 1773132276832
+  },
+  {
+    "source": "Hacker News",
+    "topic": "技术与AI",
+    "title": "macOS Tahoe windows have different corner radiuses",
+    "summary": "这篇文章的核心观点是：macOS Tahoe版本中的窗口具有不同的圆角半径设计。",
+    "url": "https://lapcatsoftware.com/articles/2026/3/1.html",
+    "fetched_at": 1773132278683
+  },
+  {
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "Contra Myself on Free Will",
+    "summary": "作者之前为自由意志辩护，认为自由意志与决定论兼容，自由意志是基于理由和价值观的deliberative算法。",
+    "url": "https://www.lesswrong.com/posts/EqLJBksk29BWkEmML/contra-myself-on-free-will-1",
+    "fetched_at": 1773132281191
+  },
+  {
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "Monday AI Radar #16",
+    "summary": "人工智能政治化程度将不断加深，政治家们正意识到AI的重要性并倾向于增加政府干预。",
+    "url": "https://www.lesswrong.com/posts/LF7bJpjrg3knhECbz/monday-ai-radar-16",
+    "fetched_at": 1773132283343
+  },
+  {
+    "source": "LessWrong",
+    "topic": "理性与决策",
+    "title": "The case for AI safety capacity-building work\n",
+    "summary": "AI安全领域的边缘员工应该创建专注于能力建设的新组织，而非继续在大型机构工作，这样能产生更大影响。",
+    "url": "https://www.lesswrong.com/posts/RyKDbBkemNuRezTvt/the-case-for-ai-safety-capacity-building-work",
+    "fetched_at": 1773132285744
+  }
+]
